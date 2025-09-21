@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <body>
+    <h2>Upload Founder Material</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <input type="file" name="file">
+      <input type="submit" value="Upload">
+    </form>
+
+    <h2>All Deal Notes</h2>
+    {% for note in notes %}
+      <div style="border:1px solid #ccc; padding:10px; margin:10px;">
+        <h3>{{ note.startup_name }}</h3>
+        <p><b>Sector:</b> {{ note.sector }}</p>
+        <p><b>Summary:</b> {{ note.summary }}</p>
+        <h4>Benchmarks</h4>
+        <ul>
+        {% for k,v in note.benchmarks.items() %}
+          <li>{{k}}: {{v}}</li>
+        {% endfor %}
+        </ul>
+        <h4>Risks</h4>
+        <ul>
+        {% for r in note.risks %}
+          <li>{{r}}</li>
+        {% endfor %}
+        </ul>
+        <p><b>Growth Potential:</b> {{ note.growth_potential }}</p>
+        <p><b>Recommendation:</b> {{ note.recommendation }}</p>
+      </div>
+    {% endfor %}
+  </body>
+</html>

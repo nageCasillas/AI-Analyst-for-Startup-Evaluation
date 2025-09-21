@@ -1,0 +1,6 @@
+flask
+google-generativeai
+langgraph
+pydantic
+PyPDF2
+python-pptx

@@ -1,0 +1,15 @@
+Just got off a call with the founders of SwiftCart. They’re building an AI-powered checkout system for small retailers. 
+They claim about 200 stores are already using it and monthly revenue is around $60k, but churn seems high. 
+They want to raise $3M seed. Market they talk about is “$100B+ retail automation” which feels inflated. 
+Biggest issue: no clear enterprise customers yet.  
+
+Later, I reviewed a deck from AgroSense. This is an agri-tech startup using sensors + ML to monitor soil health. 
+Their pilot farms in Iowa showed 18% higher yield. 
+Currently pre-revenue but 10 farms signed letters of intent. 
+Founder background: PhD in agronomy.  
+They estimate TAM $25B, focusing first on Midwest row crops. 
+Looks promising, but the hardware costs may be a bottleneck.  
+
+Oh and a short email update from MedAssist AI – healthcare chatbot for hospitals. 
+They just closed $1.5M pre-seed. Claim early traction in 3 clinics. 
+But HIPAA compliance questions are still unanswered.  
